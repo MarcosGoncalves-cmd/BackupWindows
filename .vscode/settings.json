@@ -1,0 +1,10 @@
+{
+  "java.configuration.maven.userSettingsFile": null,
+  "java.project.outputPath": "target/classes",
+  "java.project.referencedLibraries": [],
+  "[java]": {
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true
+  },
+  "redhat.telemetry.enabled": false
+}

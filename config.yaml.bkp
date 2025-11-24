@@ -1,0 +1,3 @@
+﻿source_dir: C:\temp\src-test
+backup_root: C:\temp\dst-test
+retention_days: 1
